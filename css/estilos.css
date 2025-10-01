@@ -1,0 +1,37 @@
+.body{
+ margin: 0;
+ padding: 0;
+background-color: white;    
+}
+.flexcontainer{
+    display: flex;
+gap: 30px;
+}
+
+.Container1{
+ width: 75%;
+ border: 2px solid #ccc;
+ overflow: hidden;
+}
+.Container2{
+ 
+border: 2px solid #ccc;
+overflow: hidden;
+margin-top: 60px;
+
+}
+.button1{
+    width: 85%;
+    height: 45px;
+    background-color: gray;
+    margin: 0 auto;
+    display: block;
+    color: white;
+}
+.text1{
+    margin-left: 50px;
+    margin-right: 50px;
+    font-size: 30px;
+
+
+}
